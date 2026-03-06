@@ -13,8 +13,6 @@ build:
 
 python:
   install:
-    - method: pip
-      path: .
     - requirements: source/requirements.txt
 
 formats:
