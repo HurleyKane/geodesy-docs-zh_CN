@@ -94,9 +94,10 @@ napoleon_use_rtype = True
 
 
 # -- Options for HTML output -------------------------------------------------
-html_logo = "_static/images/cig_short_pylith.png"
+html_logo = "_static/images/geodesy-logo3.png"
 html_theme = "pydata_sphinx_theme"
-html_title = "geodesy"
+# html_theme = "pydata_rtd_theme"
+html_title = "geodesy 0.0.5dev documentation"
 html_context = {
     "default_mode": "light",
     "github_user": "HurleyKane",
@@ -118,7 +119,7 @@ html_theme_options = {
     "use_edit_page_button": True,
     "navbar_start": ["navbar-logo"],
     "footer_end": ["last-updated"], 
-    "primary_sidebar_end": ["sidebar-cig"], # 添加侧边栏消息
+    "primary_sidebar_end": ["sidebar"], # 添加侧边栏消息
 }
 html_static_path = ["_static"]
 html_css_files = [
@@ -128,5 +129,5 @@ html_last_updated_fmt = ""
 
 
 # -- Internationalization ----------------------------------------------------
-language = "zh_CN"
+language = "en"
 numfig = True
